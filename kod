@@ -1,0 +1,54 @@
+CREATE TABLE items (
+id_i number,
+name_items varchar(80),
+price number,
+id_s number
+);
+
+CREATE TABLE resurs(
+id_r number,
+price number);
+
+CREATE TABLE result(
+id_result number,
+faim number,
+price number);
+
+CREATE TABLE skillset(
+id_s number,
+name_skillset varchar2 (200)
+);
+CREATE TABLE orders(
+id_o number,
+id_i number,
+id_r number,
+time timestamp);
+CREATE TABLE profit(
+id_p number,
+id_i number,
+id_result number,
+sell number);
+
+INSERT INTO skillset VALUES (1, 'Тяжелая броня');
+INSERT INTO skillset VALUES (2, 'Средняя броня');
+INSERT INTO skillset VALUES (3, 'Легкая броня');
+
+INSERT INTO items VALUES (1, 'Броня солдата', 10000, 1);
+INSERT INTO items VALUES (2, 'Куртка охотника', 15000, 2);
+INSERT INTO items VALUES (3, 'Мантия Клирика', 20000, 3);
+
+INSERT INTO resurs VALUES (1, 650);
+INSERT INTO resurs VALUES (2, 1000);
+INSERT INTO resurs VALUES (3, 1250);
+
+INSERT INTO result VALUES (1, 5000, 100000);
+INSERT INTO result VALUES (2, 7000, 200000);
+INSERT INTO result VALUES (3, 8000, 300000);
+
+INSERT INTO profit VALUES (1, 1, 1, 50000);
+INSERT INTO profit VALUES (2, 2, 2, 70000);
+INSERT INTO profit VALUES (3, 3, 3, 100000);
+
+INSERT INTO orders VALUES (1, 1, 1, '21-10-2006');
+INSERT INTO orders VALUES (2, 2, 2, '22-10-2007');
+INSERT INTO orders VALUES (3, 3, 3, '23-10-2008');
